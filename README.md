@@ -1,6 +1,6 @@
 # Luna Tomato Advertising (ESA SpOC 4, Challenge 3)
 
-Projekt universitar. Problemi: të zgjedhim anije kozmike në orbita hënore dhe fazat e tyre, në mënyrë që pulset e okultimit të riprodhojnë sinjalin Morse "Tomatoes for sale" me MSE < 0.05, duke përdorur sa më pak anije të jetë e mundur. Rezultati (pikët) është numri i anijeve: sa më i vogël, aq më mirë.
+Projekt universitar. Problemi: të zgjedhim anije kozmike në orbita hënore dhe fazat e tyre, në mënyrë që pulset e okultimit të riprodhojnë sinjalin Morse "Tomatoes for sale" me MSE < 0.05, duke përdorur sa më pak anije të jetë e mundur. Rezultati (pikët) është numri i anijeve: sa më i vogël, aq më mirë. Problemi është pjesë e garës ESA SpOC 4 (platforma Optimise), ku renditja bëhet sipas numrit të anijeve.
 
 ## Rezultati më i mirë
 
@@ -41,7 +41,7 @@ Fillojmë me greedy, pastaj SA përmirëson zgjidhjen. Energjia = numri i anijev
 
 ## Kufizimet
 
-- 32 anije është më e mira që gjetëm, me margjinë shumë të vogël nga pragu 0.05 (MSE 0.0498). Vetëm një seed nga 9 me pragun e ri e arriti, pra rezultati varet shumë nga fati i seed-it.
+- 32 anije është më e mira që gjetëm, me margjinë shumë të vogël nga pragu 0.05 (MSE 0.0498). Vetëm një seed e arriti 32 me pragun e ri, pra rezultati varet shumë nga fati i seed-it.
 - Në tabelën Optimise rezultatet më të mira janë 28-29 anije, pra metoda jonë mund të përmirësohet (p.sh. algoritme gjenetike ose kërkim më i mirë i fazave).
 
 ## Skedarët
@@ -55,6 +55,7 @@ Fillojmë me greedy, pastaj SA përmirëson zgjidhjen. Energjia = numri i anijev
 - `long_run.py`: ekzekutime të gjata me seed-e të ndryshme
 - `prune.py`: heq anijet e tepërta
 - `plot_best.py`: vizaton zgjidhjen më të mirë
+- `notebookc368b99ee6.ipynb`: notebook Kaggle me demonstrim të shkurtër
 - `results/`: rezultatet dhe zgjidhjet (`.npy`)
 
 ## Si ekzekutohet
@@ -68,7 +69,7 @@ python long_run.py 30 1 2 3    # 30 min, seed-et 1, 2, 3
 python plot_best.py
 ```
 
-Nevojiten vetëm `numpy` dhe `matplotlib`.
+Nevojiten vetëm `numpy` dhe `matplotlib`. Projekti u ekzekutua edhe në Kaggle (shih notebook-un): `01_explore.py` dhe `run_tests.py` me kohë të shkurtra dhanë 40-44 anije të vlefshme.
 
 ## Kredite
 
